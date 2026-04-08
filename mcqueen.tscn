@@ -1,0 +1,41 @@
+[gd_scene format=3 uid="uid://dtlodt2wrn52s"]
+
+[ext_resource type="PackedScene" uid="uid://ug6fpwhnsi41" path="res://limit.tscn" id="1_74soq"]
+[ext_resource type="PackedScene" uid="uid://dnbioj787yv8s" path="res://mc_queen.tscn" id="1_qfqhh"]
+[ext_resource type="Script" uid="uid://duwd4mdrooc3t" path="res://velocitat.gd" id="3_juytd"]
+[ext_resource type="PackedScene" uid="uid://dc64qdc21dcqo" path="res://enemic.tscn" id="4_us7wh"]
+
+[node name="Node2D" type="Node2D" unique_id=182766690]
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=2091223134]
+offset_right = 1152.0
+offset_bottom = 648.0
+color = Color(0.012617188, 0.012617188, 0.012617188, 1)
+
+[node name="StaticBody2D2" parent="." unique_id=77513769 instance=ExtResource("1_74soq")]
+position = Vector2(0, 648)
+rotation = 1.7484555e-07
+
+[node name="StaticBody2D" parent="." unique_id=433543543 instance=ExtResource("1_74soq")]
+
+[node name="StaticBody2D4" parent="." unique_id=1863880967 instance=ExtResource("1_74soq")]
+position = Vector2(1152, 4.9200025e-08)
+rotation = -1.5707963
+
+[node name="StaticBody2D3" parent="." unique_id=425063407 instance=ExtResource("1_74soq")]
+rotation = 1.5707964
+
+[node name="McQueen" parent="." unique_id=170743646 instance=ExtResource("1_qfqhh")]
+position = Vector2(226, 518)
+rotation = -3.1415925
+
+[node name="Label" type="Label" parent="." unique_id=382849678]
+offset_left = 448.0
+offset_top = 58.0
+offset_right = 545.0
+offset_bottom = 190.0
+script = ExtResource("3_juytd")
+
+[node name="Area2D" parent="." unique_id=1862817869 instance=ExtResource("4_us7wh")]
+position = Vector2(229, 147)
+scale = Vector2(0.5, 0.5)

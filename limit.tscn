@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://ug6fpwhnsi41"]
+
+[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_qfqhh"]
+
+[node name="StaticBody2D" type="StaticBody2D" unique_id=77513769]
+rotation = 3.1415927
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1139497383]
+shape = SubResource("WorldBoundaryShape2D_qfqhh")
